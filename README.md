@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <a href="https://linkedin.com/in/zehrakolat" target="blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="zehra kolat linkedin" /></a>
+  <a href="https://www.linkedin.com/in/zehra-kolat-ba4ab3200/" target="blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="zehra kolat linkedin" /></a>
   <a href="mailto:zeyraa458@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="zehra kolat email" /></a>
 </p>
 
