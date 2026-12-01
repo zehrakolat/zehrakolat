@@ -1,6 +1,6 @@
 <h1 align="center">Hi there, I'm Zehra Kolat! 👋</h1>
-<h3 align="center">Mathematics & Software Engineering Double Major Student</h3>
-<p align="center"> Focusing on Cryptography, AI, and Backend Development </p>
+<h3 align="center">Software Engineering Senior Student & Mathematics Graduate</h3>
+<p align="center"> Focusing on Cryptography, AI, Backend Development, and Full-Stack Technologies </p>
 <p align="center">
   <em>"Turning abstract algebra into efficient backend logic."</em>
 </p>
@@ -14,12 +14,13 @@
 
 ### 👩‍💻 About Me
 
-I am a senior student at **Istinye University**, pursuing a double major in **Mathematics** and **Software Engineering** with a full scholarship. I combine strong analytical skills with software development to solve complex problems.
+I am a senior Software Engineering double-major student at **Istinye University**, having graduated with a Bachelor's degree in **Mathematics** on a full scholarship. I combine strong analytical problem-solving skills with practical software development experience.
 
-- 🔭 I worked on **RSA Cryptosystems & Data Security** (Bachelor's Thesis). 
-- 🤖 I have developed projects like **Medical Chatbot (AI/NLP)** and **Data Analysis Tools**.
-- 🌱 I’m currently learning **Cyber Security, Advanced Algorithms, and Backend Architectures**.
-- ⚡ Fun fact: I love analyzing time series data as much as I love coding!
+- 🔭 I completed my undergraduate thesis on **RSA Cryptosystems & Data Security**, implementing cryptographic algorithms and analyzing their strengths/weaknesses.
+- 💼 I interned at **İhsan Bilgisayar Yazılım (İhsan AI)**, developing corporate web interfaces with HTML/CSS/JS & C# .NET Core, running QA/regression tests, and building a React Native & Expo mobile prototype.
+- 🤖 I have developed projects like an **MVC E-Commerce Platform**, a **Medical Chatbot (AI/NLP)**, and **Database & Machine Learning Systems**.
+- 🌱 I’m currently learning **Advanced Backend Architectures, Cyber Security, and Software Verification**.
+- ⚡ Fun fact: I love analyzing patterns and time series data as much as I love coding!
 
 ---
 
@@ -30,6 +31,18 @@ I am a senior student at **Istinye University**, pursuing a double major in **Ma
   </a>
   <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> 
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> 
+  </a>
+  <a href="https://docs.microsoft.com/en-us/dotnet/csharp/" target="_blank" rel="noreferrer"> 
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/> 
+  </a>
+  <a href="https://dotnet.microsoft.com/" target="_blank" rel="noreferrer"> 
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dotnetcore/dotnetcore-original.svg" alt="dotnetcore" width="40" height="40"/> 
+  </a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> 
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> 
+  </a>
+  <a href="https://reactnative.dev/" target="_blank" rel="noreferrer"> 
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="react" width="40" height="40"/> 
   </a>
   <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> 
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> 
@@ -63,11 +76,8 @@ I am a senior student at **Istinye University**, pursuing a double major in **Ma
   </a>
 </p>
 
-
 ### 📊 GitHub Stats
 
 <div align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=zehrakolat&theme=radical" alt="zehrakolat" />
 </div>
-
-
